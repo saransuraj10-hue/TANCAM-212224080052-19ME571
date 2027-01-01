@@ -33,4 +33,4 @@ To design and assemble a Geneva Wheel Mechanism using the Assembly Design applic
 ## Result
 Successfully assembled a Geneva Wheel Mechanism in 3DEXPERIENCE, demonstrating the conversion of continuous rotary motion into intermittent rotary motion.
 
-**link** https://drive.google.com/file/d/1t0d52nlACnZkKXg2rYsaXzvItdts2AE8/view?usp=drive_link
+**link** https://drive.google.com/drive/folders/1IVQau7u3kzex9Hj4uFORRWCFuqM52Ptr?usp=drive_link
