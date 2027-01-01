@@ -30,4 +30,4 @@ To create a revolved surface by rotating a 2D profile around a specified axis us
 
 ## Result
 Successfully created a 3D revolved surface using the Revolve feature in 3DEXPERIENCE.
-**link** https://drive.google.com/file/d/1u1VN18Ck_LWliKbVO90P7EB9SrhGeEj3/view?usp=drive_link
+**link** https://drive.google.com/drive/folders/1IVQau7u3kzex9Hj4uFORRWCFuqM52Ptr?usp=drive_link
