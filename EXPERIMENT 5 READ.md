@@ -26,7 +26,8 @@ To create a mechanical shaft assembly using the Assembly Design application in 3
 9. Inspect the completed shaft assembly for proper fit and alignment.
 
 **OUTCOME**
-<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/9c84ce8f-0580-49d4-875a-6d9cef262ad2" />
+<img width="1600" height="1000" alt="shaft assembly" src="https://github.com/user-attachments/assets/fa850804-2ad8-4454-896d-9e941294bc37" />
+
 
 
 ## Result
