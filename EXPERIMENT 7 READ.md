@@ -30,4 +30,5 @@ To generate a 3D surface by extruding a 2D profile along a specified direction u
 
 ## Result
 Successfully generated a 3D extruded surface using the Extrude feature in 3DEXPERIENCE.
-**link** https://drive.google.com/file/d/1Z-DkZbG0IgfiGno8VUsjMw5PEEKX4l-l/view?usp=drive_link
+**link** 
+https://drive.google.com/drive/folders/1IVQau7u3kzex9Hj4uFORRWCFuqM52Ptr?usp=drive_link
