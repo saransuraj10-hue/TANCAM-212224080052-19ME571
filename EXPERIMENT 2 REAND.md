@@ -24,9 +24,8 @@ To create a 3D rotational mechanical component using the Shaft feature in the 3D
 10. Confirm the operation and inspect the resulting 3D model.
     
 **OUTCOME**
-<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/6e7dab90-083a-488b-baf9-5512f7a66002" />
-<img width="1600" height="900" alt="WhatsApp Image 2026-12-11 at 9 32 04 AM (1)" src="https://github.com/user-attachments/assets/60639ff7-3bdf-412a-8a3c-e28035581ec2" />
-<img width="1600" height="900" alt="WhatsApp Image 2026-12-11 at 9 32 04 AM (2)" src="https://github.com/user-attachments/assets/69617353-4e61-4166-afe5-1af4ce3d47b7" />
+<img width="1600" height="1000" alt="2" src="https://github.com/user-attachments/assets/63b6369e-0acd-40d1-abbf-ef814646c07d" />
+
 
 
 ## Result
